@@ -1,0 +1,37 @@
+{
+  "name": "InvoiceKit",
+  "shortName": "InvoiceKit",
+  "tagline": "Local invoicing & payment reminders",
+  "description": "Create professional invoices locally with line items, tax, and multi-currency. Track clients, draft overdue reminders with your own Gemini key, and export CSV for accounting or print-ready HTML. No servers, no accounts, no telemetry.",
+  "theme": "#b91c1c",
+  "category": "Productivity",
+  "price": "19",
+  "currency": "USD",
+  "platforms": ["PWA", "Microsoft Store"],
+  "iconShape": "doc",
+  "free": { "text": "Manual invoices (up to 5/month) + AI reminder drafting (up to 20/month)", "aiLimit": "up to 20 AI generations per month" },
+  "pro": { "text": "Everything in Free, no monthly limits", "price": "$19 once" },
+  "features": ["Invoice CRUD: client, line items, tax rate, discount, multi-currency", "Automatic totals: subtotal, tax, discount, total", "Overdue reminder drafting with your own Gemini key (gentle / firm / urgent tones)", "Print-ready HTML export per invoice", "CSV export in clean columns for your accounting workflow", "IndexedDB local storage — zero upload", "Installable PWA (Windows, macOS, Linux, Android, iOS browsers)"],
+  "facts": [
+    { "label": "Storage", "value": "100% on-device (IndexedDB), zero upload" },
+    { "label": "AI", "value": "Bring-your-own-key Gemini — we are not in the middle" },
+    { "label": "Export", "value": "CSV + print-ready HTML" },
+    { "label": "Price", "value": "$19 one-time (Pro); Free tier with soft monthly limits" },
+    { "label": "Privacy", "value": "No servers, no accounts, no telemetry" }
+  ],
+  "comparison": { "title": "InvoiceKit vs free cloud invoicing", "headers": ["InvoiceKit", "Free cloud invoicing"], "rows": [["$19 once", "Free tier or ~$15+/mo"], ["100% local", "Cloud + account required"], ["No region lock", "Region-restricted free tiers"]] },
+  "faq": [
+    { "q": "Where is my data stored?", "a": "On your device in IndexedDB. Nothing is uploaded." },
+    { "q": "Does it use AI?", "a": "Yes — overdue reminder drafting with your own Gemini key. Requests go directly from your browser to Google; we are not in the middle." },
+    { "q": "Is there a free version?", "a": "Yes — manual invoices (up to 5/month) and AI reminder drafting (up to 20/month) are free. Pro removes the limits." },
+    { "q": "What does Pro cost?", "a": "$19 one-time, no subscription." }
+  ],
+  "differentiator": "One-time price + no region lock + local-first + AI reminders.",
+  "keywords": ["invoice", "invoicing", "billing", "payment reminder", "freelance", "local", "offline", "privacy"],
+  "jsonldType": "SoftwareApplication",
+  "social": "InvoiceKit: local invoicing with AI payment reminders, $19 once, zero upload.",
+  "ai": "Google Gemini (bring your own key)",
+  "crossLinks": [
+    { "name": "ReceiptSnap — expense receipt ledger", "desc": "Companion app for the expense side of your business.", "url": "" }
+  ]
+}
