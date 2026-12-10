@@ -11,7 +11,15 @@
   "iconShape": "doc",
   "free": { "text": "Manual invoices (up to 5/month) + AI reminder drafting (up to 20/month)", "aiLimit": "up to 20 AI generations per month" },
   "pro": { "text": "Everything in Free, no monthly limits", "price": "$19 once" },
-  "features": ["Invoice CRUD: client, line items, tax rate, discount, multi-currency", "Automatic totals: subtotal, tax, discount, total", "Overdue reminder drafting with your own Gemini key (gentle / firm / urgent tones)", "Print-ready HTML export per invoice", "CSV export in clean columns for your accounting workflow", "IndexedDB local storage — zero upload", "Installable PWA (Windows, macOS, Linux, Android, iOS browsers)"],
+  "features": [
+    "Invoice CRUD: client, line items, tax rate, discount, multi-currency",
+    "Automatic totals: subtotal, tax, discount, total",
+    "Overdue reminder drafting with your own Gemini key (gentle / firm / urgent tones)",
+    "Print-ready HTML export per invoice",
+    "CSV export in clean columns for your accounting workflow",
+    "IndexedDB local storage — zero upload",
+    "Installable PWA (Windows, macOS, Linux, Android, iOS browsers)"
+  ],
   "facts": [
     { "label": "Storage", "value": "100% on-device (IndexedDB), zero upload" },
     { "label": "AI", "value": "Bring-your-own-key Gemini — we are not in the middle" },
@@ -19,7 +27,15 @@
     { "label": "Price", "value": "$19 one-time (Pro); Free tier with soft monthly limits" },
     { "label": "Privacy", "value": "No servers, no accounts, no telemetry" }
   ],
-  "comparison": { "title": "InvoiceKit vs free cloud invoicing", "headers": ["InvoiceKit", "Free cloud invoicing"], "rows": [["$19 once", "Free tier or ~$15+/mo"], ["100% local", "Cloud + account required"], ["No region lock", "Region-restricted free tiers"]] },
+  "comparison": {
+    "title": "InvoiceKit vs free cloud invoicing",
+    "headers": ["InvoiceKit", "Free cloud invoicing"],
+    "rows": [
+      ["$19 once", "Free tier or ~$15+/mo"],
+      ["100% local", "Cloud + account required"],
+      ["No region lock", "Region-restricted free tiers"]
+    ]
+  },
   "faq": [
     { "q": "Where is my data stored?", "a": "On your device in IndexedDB. Nothing is uploaded." },
     { "q": "Does it use AI?", "a": "Yes — overdue reminder drafting with your own Gemini key. Requests go directly from your browser to Google; we are not in the middle." },
