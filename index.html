@@ -85,14 +85,30 @@
       ],
       "table": {
         "title": "By status",
-        "columns": ["Status", "Count", "Total"],
+        "columns": [
+          "Status",
+          "Count",
+          "Total"
+        ],
         "rows": "cat",
         "groupBy": "status",
         "sumField": "total"
       }
     },
     "csv-export": {
-      "columns": ["number", "client", "clientEmail", "currency", "subtotal", "tax", "discount", "total", "status", "dueDate", "createdAt"],
+      "columns": [
+        "number",
+        "client",
+        "clientEmail",
+        "currency",
+        "subtotal",
+        "tax",
+        "discount",
+        "total",
+        "status",
+        "dueDate",
+        "createdAt"
+      ],
       "source": "invoices",
       "fileName": "invoices.csv",
       "jsonFileName": "invoices.json"
@@ -138,8 +154,7 @@
     "body": "<p>InvoiceKit is a local invoicing tool. Create invoices with line items, tax, and multi-currency; track clients and status; draft overdue reminders with AI (your own key); export CSV for accounting or print-ready HTML. No servers, no accounts, no telemetry — all data stays on your device.</p><h3>AI</h3><p>Reminder drafting uses a bring-your-own-key model: requests go directly from your browser to Gemini. We are not in the middle, we do not store your key, and your key is held only for the session.</p><h3>Limits</h3><p>Free plan allows up to 5 manual invoices and 20 AI generations per month (soft limit). Pro removes the limits.</p>"
   },
   "vendorFsrs": false
-};
-</script>
+};</script>
   <script type="module" src="js/boot.js"></script>
 </body>
 </html>
